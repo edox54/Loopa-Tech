@@ -3,7 +3,7 @@ import { Mail, MapPin, CheckCircle2, Send, Clock, Globe, ArrowRight, ShieldCheck
 import { useTranslation } from 'react-i18next';
 import { Seo } from './Seo';
 import { Reveal } from './Reveal';
-import { CALENDLY_URL, SERVICES_DATA } from '../data';
+import { PLATFORM_URL, SERVICES_DATA } from '../data';
 import { pickLang, useLang } from '../lib/i18nData';
 
 const BUDGET_OPTIONS = [
@@ -54,10 +54,6 @@ export function ContactoView() {
       mensaje: '',
     });
     setIsSubmitted(false);
-  };
-
-  const openCalendly = () => {
-    window.open(CALENDLY_URL, 'loopa-calendly', 'width=680,height=780');
   };
 
   return (
@@ -112,14 +108,16 @@ export function ContactoView() {
                 </div>
 
                 {isQualifiedBudget && (
-                  <button
+                  <a
                     id="cta-agenda-demo"
-                    onClick={openCalendly}
+                    href={PLATFORM_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center space-x-2 bg-gradient-to-r from-brand-coral to-brand-cyan hover:brightness-110 text-brand-navy font-bold text-sm px-6 py-3 rounded-xl transition-all cursor-pointer shadow-lg shadow-brand-coral/20"
                   >
                     <CalendarClock className="w-4 h-4" />
                     <span>{t('cta.scheduleDemo')}</span>
-                  </button>
+                  </a>
                 )}
 
                 {/* Simulated ticket summary card */}

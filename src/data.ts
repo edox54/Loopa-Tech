@@ -4,7 +4,7 @@ import { Service, ProjectCase, BlogPost, FAQItem } from './types';
 export const CALENDLY_URL = import.meta.env?.VITE_CALENDLY_URL || 'https://calendly.com/asancho-6u/30min';
 
 // Links provided by the client (doc 2026-10-20).
-export const PLATFORM_URL = import.meta.env?.VITE_PLATFORM_URL || 'https://loopa-platform-dev-409690690590.us-central1.run.app/dashboard/';
+export const PLATFORM_URL = import.meta.env?.VITE_PLATFORM_URL || 'https://platform.loopa.technology/';
 export const DEMO_VIDEO_EMBED = 'https://drive.google.com/file/d/1J_HqXKexQWradNAjQDv940HBNk8o3LRY/preview';
 export const WHATSAPP_URL = 'https://wa.me/593996905953';
 
@@ -557,7 +557,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
 
       <h2>¿Cuánto capital tienes atrapado en bodegas por no conectar tu información con el mercado correcto?</h2>
       <p>Dejar que tus productos de baja rotación sigan acumulando polvo te cuesta almacenamiento, liquidez y margen operativo todos los días.</p>
-      <p>¿Quieres ver cómo conectar tus sistemas actuales a un motor predictivo que empiece a mover tu inventario en días y no en meses? <a href="/contacto"><strong>Solicita una demo en vivo con el equipo de Loopa</strong></a>.</p>
+      <p>¿Quieres ver cómo conectar tus sistemas actuales a un motor predictivo que empiece a mover tu inventario en días y no en meses? <a href="https://platform.loopa.technology/" target="_blank" rel="noopener noreferrer"><strong>Solicita una demo en vivo con el equipo de Loopa</strong></a>.</p>
     `,
       en: `
       <p>If you manage inventory, finance or commercial operations, you know the nightmare well: products gathering dust in the warehouse, scattered Excel databases, ERP systems that don’t talk to each other, and commercial decisions made too late, leaving cash trapped in stock that doesn’t move.</p>
@@ -593,7 +593,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
 
       <h2>How much capital do you have trapped in warehouses because your information isn’t connected to the right market?</h2>
       <p>Letting your slow-moving products keep gathering dust costs you storage, liquidity and operating margin every single day.</p>
-      <p>Want to see how to connect your current systems to a predictive engine that starts moving your inventory in days, not months? <a href="/en/contact"><strong>Request a live demo with the Loopa team</strong></a>.</p>
+      <p>Want to see how to connect your current systems to a predictive engine that starts moving your inventory in days, not months? <a href="https://platform.loopa.technology/" target="_blank" rel="noopener noreferrer"><strong>Request a live demo with the Loopa team</strong></a>.</p>
     `,
     },
   },
