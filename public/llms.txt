@@ -26,6 +26,7 @@ Slogan / Eslogan: Crea océanos de negocios.
 - [Blog](https://loopa.technology/blog): análisis sobre datos, IA generativa, gobernanza y social listening para líderes en LatAm.
 - [Cómo conectar tus productos de baja rotación con la demanda correcta (sin cambiar tu ERP)](https://loopa.technology/blog/productos-baja-rotacion-sin-cambiar-erp): IA sobre el ERP actual para liberar la liquidez atrapada en inventario de lenta salida, con integración Plug-and-Play y arquitectura Zero-Copy.
 - [Cómo los modelos LLM privados están transformando la consulta de datos corporativos en LatAm](https://loopa.technology/blog/llm-privados-latam): riesgo de enviar datos de clientes a APIs públicas y auge del RAG privado y seguro.
+- [Social listening 2027: 7 tendencias que convierten la conversación en ventas](https://loopa.technology/blog/tendencias-social-listening-2027): del conteo de menciones al pronóstico de demanda, con datos de LatAm y Ecuador y un checklist para elegir herramienta.
 - [Recursos](https://loopa.technology/recursos): whitepapers, reportes y podcast sobre datos e inteligencia artificial.
 
 ### Legal
@@ -52,6 +53,7 @@ Slogan / Eslogan: Crea océanos de negocios.
 - [Blog](https://loopa.technology/en/blog): analysis on data, generative AI, governance and social listening for leaders across LatAm.
 - [How to Connect Your Slow-Moving Products with the Right Demand (Without Changing Your ERP)](https://loopa.technology/en/blog/slow-moving-inventory-without-changing-erp): AI on top of your current ERP to free cash trapped in slow-moving inventory, with Plug-and-Play integration and Zero-Copy architecture.
 - [How Private LLMs Are Transforming Corporate Data Search Across LatAm](https://loopa.technology/en/blog/private-llms-latam): the risk of sending customer data to public APIs and the rise of private, secure RAG.
+- [Social Listening Trends 2027: 7 Shifts That Turn Conversations into Sales](https://loopa.technology/en/blog/social-listening-trends-2027): from counting mentions to forecasting demand, with LatAm and Ecuador data and a tool-selection checklist.
 - [Resources](https://loopa.technology/en/resources): whitepapers, reports and podcast on data and artificial intelligence.
 
 ### Legal
