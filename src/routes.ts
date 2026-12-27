@@ -46,6 +46,7 @@ const SLUGS: Record<string, string> = {
   'consentimiento-blockchain-fintech': 'blockchain-consent-fintech',
   'asistente-llm-energia': 'energy-llm-assistant',
   'tendencias-social-listening-2027': 'social-listening-trends-2027',
+  'reputacion-online-ecuador-2027': 'online-reputation-ecuador-2027',
 };
 const invert = (m: Record<string, string>) => Object.fromEntries(Object.entries(m).map(([k, v]) => [v, k]));
 const EN_SEGMENTS = invert(SEGMENTS);

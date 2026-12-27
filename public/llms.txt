@@ -27,6 +27,7 @@ Slogan / Eslogan: Crea océanos de negocios.
 - [Cómo conectar tus productos de baja rotación con la demanda correcta (sin cambiar tu ERP)](https://loopa.technology/blog/productos-baja-rotacion-sin-cambiar-erp): IA sobre el ERP actual para liberar la liquidez atrapada en inventario de lenta salida, con integración Plug-and-Play y arquitectura Zero-Copy.
 - [Cómo los modelos LLM privados están transformando la consulta de datos corporativos en LatAm](https://loopa.technology/blog/llm-privados-latam): riesgo de enviar datos de clientes a APIs públicas y auge del RAG privado y seguro.
 - [Social listening 2027: 7 tendencias que convierten la conversación en ventas](https://loopa.technology/blog/tendencias-social-listening-2027): del conteo de menciones al pronóstico de demanda, con datos de LatAm y Ecuador y un checklist para elegir herramienta.
+- [Reputación online en Ecuador 2027: cómo detectar una crisis y usarla a tu favor](https://loopa.technology/blog/reputacion-online-ecuador-2027): 6 riesgos nuevos de reputación, señales de alerta con umbrales y protocolo de crisis de 24 horas para marcas y figuras públicas en Ecuador.
 - [Recursos](https://loopa.technology/recursos): whitepapers, reportes y podcast sobre datos e inteligencia artificial.
 
 ### Legal
@@ -54,6 +55,7 @@ Slogan / Eslogan: Crea océanos de negocios.
 - [How to Connect Your Slow-Moving Products with the Right Demand (Without Changing Your ERP)](https://loopa.technology/en/blog/slow-moving-inventory-without-changing-erp): AI on top of your current ERP to free cash trapped in slow-moving inventory, with Plug-and-Play integration and Zero-Copy architecture.
 - [How Private LLMs Are Transforming Corporate Data Search Across LatAm](https://loopa.technology/en/blog/private-llms-latam): the risk of sending customer data to public APIs and the rise of private, secure RAG.
 - [Social Listening Trends 2027: 7 Shifts That Turn Conversations into Sales](https://loopa.technology/en/blog/social-listening-trends-2027): from counting mentions to forecasting demand, with LatAm and Ecuador data and a tool-selection checklist.
+- [Online Reputation in Ecuador 2027: How to Spot a Crisis Before It Trends](https://loopa.technology/en/blog/online-reputation-ecuador-2027): 6 new reputation risks, early-warning thresholds and a 24-hour crisis protocol for brands and public figures in Ecuador.
 - [Resources](https://loopa.technology/en/resources): whitepapers, reports and podcast on data and artificial intelligence.
 
 ### Legal
